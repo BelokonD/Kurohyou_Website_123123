@@ -1,0 +1,18 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+    <title>Title</title>
+</head>
+<body>
+    {{message}}
+    {%for c in characters %}
+        <div>
+            {{c.name}}
+            <img src="{{c.photo}}" alt="{{c.name}} photo">
+        </div>
+    {%endfor%}
+</body>
+</html>
